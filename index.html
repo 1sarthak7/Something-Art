@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Art</title>
+    <style>
+      .watermark {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        color: rgba(255, 255, 255, 0.4);
+        font-family: inherit;
+        font-size: 14px;
+        text-decoration: none;
+        z-index: 10000;
+        pointer-events: auto;
+        letter-spacing: 1px;
+        transition: color 0.3s ease;
+      }
+      .watermark:hover {
+        color: rgba(255, 255, 255, 0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <a href="https://github.com/sarthakbhopale" target="_blank" rel="noopener noreferrer" class="watermark">Sarthak Bhopale</a>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
