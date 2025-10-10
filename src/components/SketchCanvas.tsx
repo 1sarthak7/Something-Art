@@ -101,6 +101,8 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
         buf.noSmooth();
         
         // Performance Fix: willReadFrequently
+        // perf fix: willReadFrequently=true prevents browser from optimising canvas for GPU,
+        // avoiding costly read-back stalls every frame when we call buf.loadPixels()
         ((buf as any).canvas.getContext('2d', { willReadFrequently: true }));
 
         ctx = (p.drawingContext as CanvasRenderingContext2D);
