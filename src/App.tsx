@@ -16,7 +16,7 @@ function App() {
   // Phase 3: Start Experience & Audio
   const startExperience = () => {
     if (audioRef.current) {
-      audioRef.current.play().catch(e => console.log("Audio play blocked", e));
+      audioRef.current.play().catch(e => console.warn("[Art] Audio autoplay blocked by browser policy. User must interact first.", e));
       setIsMuted(false);
     }
     setHasStarted(true);
@@ -25,7 +25,7 @@ function App() {
   const toggleMute = () => {
     if (audioRef.current) {
       if (isMuted) {
-        audioRef.current.play().catch(e => console.log("Audio play blocked", e));
+        audioRef.current.play().catch(e => console.warn("[Art] Audio autoplay blocked by browser policy. User must interact first.", e));
         setIsMuted(false);
       } else {
         audioRef.current.pause();
