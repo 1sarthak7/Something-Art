@@ -17,6 +17,8 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
   const p5InstanceRef = useRef<p5 | null>(null);
   
   // Phase 3: Synchronized Loading
+  // Bug was: loader dismissed before p5 warmed up (cold-start GPU jank on first frame)
+  // Fix: both a 2.5s timer AND 60-frame p5 warm-up must finish before onReady(true)
   const loadingTimerFinished = useRef(false);
   const p5LoadingFinished = useRef(false);
   const isUnmounted = useRef(false);
