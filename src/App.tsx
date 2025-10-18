@@ -34,7 +34,8 @@ function App() {
     }
   };
 
-  // Clean up old URLs
+  // fix: revoke old blob URLs before creating new ones to prevent memory leak
+  // Without this, every uploaded image left a dangling blob URL in memory
   useEffect(() => {
     return () => {
       if (imageSrc) {
