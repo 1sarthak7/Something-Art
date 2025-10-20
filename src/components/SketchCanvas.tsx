@@ -152,6 +152,8 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
           customImg = null;
           return;
         }
+        // fix: guard against stale closure — if user uploads another image before
+        // this callback fires, discard the result by checking currentImageUrl
         p.loadImage(url, (img) => {
           if (url === currentImageUrl) {
             customImg = img;
