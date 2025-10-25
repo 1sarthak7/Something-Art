@@ -438,6 +438,8 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
         g.noStroke(); g.pop();
       };
 
+      // core 3D math: sequential Y, X, Z axis rotation matrices followed by
+      // perspective division (focal / (focal + depth)) for natural depth scaling
       const rot3D = (x: number, y: number, z: number): [number, number, number] => {
         const cY = p.cos(rotY), sY = p.sin(rotY);
         const rx = x * cY + z * sY;
