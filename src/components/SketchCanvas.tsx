@@ -333,6 +333,9 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
         }
       };
 
+      // feat: canvas2D-native drawImage slice trick for zero-overhead glitch
+      // We bypass p5 entirely here and use ctx.drawImage on the live canvas
+      // for sub-millisecond slice copies with optional RGB channel separation
       const drawGlitchOverlay = () => {
         if (!glitchActive || glitchSlices.length === 0) return;
         const dc = ctx; 
