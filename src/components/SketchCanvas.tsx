@@ -586,6 +586,8 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
             let mode: RenderMode;
             if (transitionDone) mode = curM;
             else {
+              // spatial hash dither: each pixel independently decides which mode to
+              // render in based on its screen position vs transition progress
               const hash = ((sx * 73 + sy * 137) & 0xFF) * 0.00392;
               mode = hash < mt ? curM : prevM;
             }
