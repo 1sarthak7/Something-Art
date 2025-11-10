@@ -118,6 +118,8 @@ canvas {
   border-color: #fff;
 }
 
+/* Responsive UI: desktop shows left-aligned control panel,
+   mobile shows hamburger button + sliding drawer with backdrop blur */
 /* Phase 3: Minimalist UI Styles */
 .ui-overlay {
   position: fixed;
