@@ -21,6 +21,8 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
   // Fix: both a 2.5s timer AND 60-frame p5 warm-up must finish before onReady(true)
   const loadingTimerFinished = useRef(false);
   const p5LoadingFinished = useRef(false);
+  // fix: track unmount state to prevent "Can't perform state update on unmounted
+  // component" errors when async callbacks (loadImage, timers) fire after unmount
   const isUnmounted = useRef(false);
 
   useEffect(() => {
