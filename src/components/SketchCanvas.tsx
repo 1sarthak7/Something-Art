@@ -245,6 +245,8 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
           if (phaseT > 25) { phase = 'wilting'; phaseT = 0; triggerGlitch(); }
         }
 
+        // wilting: petals slowly droop and desaturate over ~25 seconds
+        // wilt parameter is passed to petal renderer to darken + bend them
         if (phase === 'wilting') {
           wilt = p.min(1, wilt + dt * 0.04);
           phaseT += dt;
