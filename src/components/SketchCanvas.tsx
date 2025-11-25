@@ -619,6 +619,7 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
       };
 
       p.mousePressed = () => { if (loadingPhase) return; triggerGlitch(); };
+      // keyboard shortcut: F toggles fullscreen, G manually fires a glitch
       p.keyPressed = () => {
         if (p.key === 'f' || p.key === 'F') { const fs = p.fullscreen(); p.fullscreen(!fs); }
         if (p.key === 'g' || p.key === 'G') triggerGlitch();
