@@ -210,6 +210,7 @@ const SketchCanvas: React.FC<SketchCanvasProps> = ({ imageSrc, effectMode, onRea
         autoRotX += dt * 0.12 * p.sin(t * 0.15) * re;
         autoRotZ += dt * 0.08 * p.sin(t * 0.09 + 1.5) * re;
 
+        // mouse parallax: remap mouse position to rotation angles with eased lerp
         targetMouseRotX = (p.mouseY - p.height / 2) / p.height * 1.2;
         targetMouseRotY = (p.mouseX - p.width / 2) / p.width * 1.8;
         mouseRotX += (targetMouseRotX - mouseRotX) * 0.04;
