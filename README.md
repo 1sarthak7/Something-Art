@@ -23,7 +23,7 @@
 
 <br/>
 
-## ✨ What Is This?
+##  What Is This?
 
 **Art** is a real-time, interactive generative art canvas built with `p5.js` and `React`. At its heart, the app renders stunningly detailed **3D peony flowers** — petal by petal — using CPU-driven 3D projection and then *re-renders* them as ASCII characters, ink dots, or pixel mosaics. You can also upload any photo and watch it get transformed into the same artistic effects in real-time.
 
@@ -52,7 +52,7 @@ Every second of the experience is alive: flowers grow, bloom, drift under your m
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -89,7 +89,7 @@ npm run preview
 
 ---
 
-## 🎨 How It Works
+##  How It Works
 
 ### The Art Pipeline
 
@@ -116,7 +116,7 @@ Raw Flower Math (3D vertices)
  Glitch Overlay (Canvas2D slice copy)
          │
          ▼
-    Your Screen ✨
+    Your Screen 
 ```
 
 ### Flower Life Cycle
@@ -137,7 +137,7 @@ Each peony goes through **4 phases**, fully animated:
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 peoniap5/
@@ -160,7 +160,7 @@ peoniap5/
 
 ---
 
-## ⌨️ Keyboard Shortcuts
+##  Keyboard Shortcuts
 
 | Key | Action |
 |-----|--------|
@@ -172,7 +172,7 @@ peoniap5/
 
 ---
 
-## 🖼️ Render Modes
+##  Render Modes
 
 <table>
   <thead>
